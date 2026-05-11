@@ -1,0 +1,338 @@
+{
+  "osc1_octave": {
+    "msb": 0,
+    "lsb": 8,
+    "min": 0,
+    "max": 4,
+    "channel": 0,
+    "label": "OSC 1 Octave knob (turn fully left then right)"
+  },
+  "osc1_pitch": {
+    "msb": 0,
+    "lsb": 9,
+    "min": 0,
+    "max": 1400,
+    "channel": 0,
+    "label": "OSC 1 Pitch / Fine knob"
+  },
+  "osc1_shape": {
+    "msb": 0,
+    "lsb": 10,
+    "min": 0,
+    "max": 254,
+    "channel": 0,
+    "label": "OSC 1 Shape knob (fully left to right)"
+  },
+  "osc2_octave": {
+    "msb": 0,
+    "lsb": 13,
+    "min": 0,
+    "max": 4,
+    "channel": 0,
+    "label": "OSC 2 Octave knob"
+  },
+  "osc2_pitch": {
+    "msb": 0,
+    "lsb": 14,
+    "min": 0,
+    "max": 1400,
+    "channel": 0,
+    "label": "OSC 2 Pitch / Fine knob"
+  },
+  "osc2_shape": {
+    "msb": 0,
+    "lsb": 15,
+    "min": 0,
+    "max": 254,
+    "channel": 0,
+    "label": "OSC 2 Shape knob"
+  },
+  "osc_sync": {
+    "msb": 0,
+    "lsb": 6,
+    "min": 0,
+    "max": 1,
+    "channel": 0,
+    "label": "Sync button (press ON then OFF)"
+  },
+  "osc1_level": {
+    "msb": 0,
+    "lsb": 36,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "OSC 1 Level knob"
+  },
+  "osc1_sub_level": {
+    "msb": 0,
+    "lsb": 38,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Sub Osc Level knob"
+  },
+  "osc2_level": {
+    "msb": 0,
+    "lsb": 37,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "OSC 2 Level knob"
+  },
+  "noise_level": {
+    "msb": 0,
+    "lsb": 39,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Noise Level knob"
+  },
+  "osc_fm": {
+    "msb": 0,
+    "lsb": 37,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "FM (OSC 2 \u2192 1) knob"
+  },
+  "cutoff": {
+    "msb": 0,
+    "lsb": 29,
+    "min": 0,
+    "max": 1023,
+    "channel": 0,
+    "label": "Filter Cutoff knob (all the way left then right)"
+  },
+  "resonance": {
+    "msb": 0,
+    "lsb": 31,
+    "min": 0,
+    "max": 255,
+    "channel": 0,
+    "label": "Filter Resonance knob"
+  },
+  "drive": {
+    "msb": 0,
+    "lsb": 32,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Drive knob"
+  },
+  "env1_to_filter": {
+    "msb": 0,
+    "lsb": 46,
+    "min": 0,
+    "max": 254,
+    "channel": 0,
+    "label": "Env 1 Amount knob (filter env depth)"
+  },
+  "filter_key_track": {
+    "msb": 0,
+    "lsb": 33,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Filter Key Track \u2014 Program menu: Key\u2192Filter"
+  },
+  "env1_attack": {
+    "msb": 0,
+    "lsb": 42,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 1 Attack knob"
+  },
+  "env1_decay": {
+    "msb": 0,
+    "lsb": 43,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 1 Decay knob"
+  },
+  "env1_sustain": {
+    "msb": 0,
+    "lsb": 44,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 1 Sustain knob"
+  },
+  "env1_release": {
+    "msb": 0,
+    "lsb": 45,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 1 Release knob"
+  },
+  "env2_attack": {
+    "msb": 0,
+    "lsb": 49,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 2 Attack knob"
+  },
+  "env2_decay": {
+    "msb": 0,
+    "lsb": 50,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 2 Decay knob"
+  },
+  "env2_sustain": {
+    "msb": 0,
+    "lsb": 51,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 2 Sustain knob"
+  },
+  "env2_release": {
+    "msb": 0,
+    "lsb": 52,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 2 Release knob"
+  },
+  "env2_amount": {
+    "msb": 0,
+    "lsb": 53,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "ENV 2 Amount knob"
+  },
+  "lfo1_rate": {
+    "msb": 0,
+    "lsb": 61,
+    "min": 0,
+    "max": 255,
+    "channel": 0,
+    "label": "LFO 1 Rate knob"
+  },
+  "lfo1_amount": {
+    "msb": 0,
+    "lsb": 62,
+    "min": 0,
+    "max": 254,
+    "channel": 0,
+    "label": "LFO 1 Amount knob"
+  },
+  "lfo1_shape": {
+    "msb": 0,
+    "lsb": 63,
+    "min": 0,
+    "max": 4,
+    "channel": 0,
+    "label": "LFO 1 Shape button (cycle through shapes)"
+  },
+  "lfo2_rate": {
+    "msb": 0,
+    "lsb": 68,
+    "min": 0,
+    "max": 255,
+    "channel": 0,
+    "label": "LFO 2 Rate knob"
+  },
+  "lfo2_amount": {
+    "msb": 0,
+    "lsb": 69,
+    "min": 0,
+    "max": 254,
+    "channel": 0,
+    "label": "LFO 2 Amount knob"
+  },
+  "lfo2_shape": {
+    "msb": 0,
+    "lsb": 70,
+    "min": 0,
+    "max": 4,
+    "channel": 0,
+    "label": "LFO 2 Shape button (cycle through shapes)"
+  },
+  "fx_mix": {
+    "msb": 0,
+    "lsb": 19,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "FX Mix knob (delay/chorus blend)"
+  },
+  "fx_time": {
+    "msb": 0,
+    "lsb": 18,
+    "min": 0,
+    "max": 255,
+    "channel": 0,
+    "label": "FX Time knob"
+  },
+  "reverb_mix": {
+    "msb": 0,
+    "lsb": 24,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Reverb Mix knob"
+  },
+  "reverb_decay": {
+    "msb": 0,
+    "lsb": 27,
+    "min": 0,
+    "max": 255,
+    "channel": 0,
+    "label": "Reverb Decay \u2014 Program menu"
+  },
+  "overdrive": {
+    "msb": 0,
+    "lsb": 35,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Overdrive knob"
+  },
+  "vintage": {
+    "msb": 0,
+    "lsb": 34,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Vintage knob"
+  },
+  "glide_rate": {
+    "msb": 0,
+    "lsb": 2,
+    "min": 0,
+    "max": 127,
+    "channel": 0,
+    "label": "Glide Rate knob"
+  },
+  "mod1_source": {
+    "msb": 0,
+    "lsb": 77,
+    "min": 0,
+    "max": 19,
+    "channel": 0,
+    "label": "Mod slot 1: cycle SOURCE selector"
+  },
+  "mod1_dest": {
+    "msb": 0,
+    "lsb": 109,
+    "min": 0,
+    "max": 55,
+    "channel": 0,
+    "label": "Mod slot 1: cycle DEST selector"
+  },
+  "mod1_amount": {
+    "msb": 0,
+    "lsb": 93,
+    "min": 0,
+    "max": 254,
+    "channel": 0,
+    "label": "Mod slot 1: AMOUNT knob"
+  }
+}

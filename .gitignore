@@ -1,0 +1,29 @@
+# Build output
+build/
+cmake-build-*/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# IDE
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+
+# Compiled plugin artefacts (installed copies)
+*.vst3
+*.component
+
+# Object files
+*.o
+*.a
+*.so
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+proto/sysex_dumps/*.syx
+proto/sysex_dumps/*.bin
